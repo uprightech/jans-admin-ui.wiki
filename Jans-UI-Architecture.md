@@ -70,7 +70,7 @@ the availability/use of url routing on the client side or the server side
 
 #### 3.3 Page Contents and widgets
 
-    Each page will have page contents injected in the provided template. It should be possible for each page contents to be contained within 
+  Each page will have page contents injected in the provided template. It should be possible for each page contents to be contained within 
 specific classes (typescript) which are dynamically plugged in at runtime , and called upon for rendering (ReactJS). That alongside data that 
 still will be coming from some data provider(s). Widgets , like for example the dashboard widgets ought to be pluggable , and possibly in the near
 future interchangeable at runtime, meaning it should be possible to choose at any point in time what metrics should be displayed on a dashboard , or 
